@@ -23,3 +23,4 @@ def main():
 		print("13: PKP InterCity (Rawicz->Poznan Glowny) IC 3816 'GWAREK' Rawicz: platform 1; Poznan Glowny: platform 10; (08:37->09:30)\n")
 		print("14: PKP InterCity (Rawicz->Poznan Glowny) IC 45110 'HEWELIUSZ (P03)' Rawicz: platform 1; Poznan Glowny: platform 1; (09:35->10:29)\n") 
 		print("15: PKP POLREGIO (Rawicz->Poznan Glowny) PR 79501 PKM Rawicz: platform 2; Poznan Glowny: platform 7; (09:49->11:18)\n")
+		print("16: PKP InterCity (Rawicz->Poznan Glowny) IC 38104 'MALCZEWSKI (P10)' Rawicz: platform 1; Poznan Glowny: platform 10; (10:34->11:29)\n")
