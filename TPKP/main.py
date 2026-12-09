@@ -21,4 +21,5 @@ def main():
 		print("11: PKP KolejeDolnoslaskie + PKP InterCity (Rawicz->Leszno) KD 67209 Rawicz: platform 1; Leszno: platform 6; (07:22->07:41) + IC 6504 'MIESZKO' Leszno: platform 2; Poznan Glowny: platform 3; (07:47->08:20)\n")
 		print("12: PKP InterCity (Rawicz->Poznan Glowny) IC 6114 'MAMRY' Rawicz: platform 1; Poznan Glowny: platform 8; (07:47->08:40)\n")
 		print("13: PKP InterCity (Rawicz->Poznan Glowny) IC 3816 'GWAREK' Rawicz: platform 1; Poznan Glowny: platform 10; (08:37->09:30)\n")
-		print("14: PKP InterCity (Rawicz->Poznan Glowny IC 45110 'HEWELIUSZ (P03)' Rawicz: platform 1; Poznan Glowny: platform 1; (09:35->10:29)\n") 
+		print("14: PKP InterCity (Rawicz->Poznan Glowny) IC 45110 'HEWELIUSZ (P03)' Rawicz: platform 1; Poznan Glowny: platform 1; (09:35->10:29)\n") 
+		print("15: PKP POLREGIO (Rawicz->Poznan Glowny) PR 79501 PKM Rawicz: platform 2; Poznan Glowny: platform 7; (09:49->11:18)\n")
