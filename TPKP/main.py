@@ -8,7 +8,7 @@ def main():
 	if (f == t):
 		print("by foot :)")
 	elif (f == "rawicz".lower() and t == "poznan glowny".lower()):
-		print("1: PKP InterCity (Rawicz->Poznan Glowny) 460 'Baltic Express' Rawicz: platform 1; Poznan Glowny: platform 3; (00:06->00:58)\n")
+		print("1: PKP InterCity (Rawicz->Poznan Glowny) 460 'Baltic Express (PX93)' Rawicz: platform 1; Poznan Glowny: platform 3; (00:06->00:58)\n")
 		print("2: PKP InterCity (Rawicz->Poznan Glowny) 430 'Ursa' Rawicz: platform 1; Poznan Glowny: platform 5; (01:29->02:22)\n")
 		print("3: PKP KolejeWielkopolskie (Rawicz->Poznan Glowny) 70837 PKM1/PKM4 Rawicz: platform 2; Poznan Glowny: platform 2; (04:06->05:30)\n")
 		print("4: PKP POLREGIO + PKP KolejeDolnoslaskie (Rawicz->Leszno) 67111 KD SPRINTER SKRZAT Rawicz:platform 1; Leszno: platform 6; (04:34->04:55) + (Leszno->Poznan Glowny) POLREGIO 77751 PKM 1 Leszno: platform 3; Poznan Glowny: platform 7; (05:08->06:18) \n")
